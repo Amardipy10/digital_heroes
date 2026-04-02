@@ -14,6 +14,15 @@
     }
   ],
   "routes": [
+    { "src": "/api/auth/(.*)", "dest": "/api/auth.js" },
+    { "src": "/api/scores(?:/(.*))?", "dest": "/api/scores.js" },
+    { "src": "/api/subscriptions/(.*)", "dest": "/api/subscriptions.js" },
+    { "src": "/api/draws/(.*)", "dest": "/api/draws.js" },
+    { "src": "/api/charities(?:/(.*))?", "dest": "/api/charities.js" },
+    { "src": "/api/admin/(.*)", "dest": "/api/admin.js" },
+    { "src": "/api/winners/(.*)", "dest": "/api/winners.js" },
+    { "src": "/api/donations(?:/(.*))?", "dest": "/api/donations.js" },
+    { "src": "/api/webhooks/(.*)", "dest": "/api/webhooks.js" },
     {
       "src": "/api/(.*)",
       "dest": "/api/$1"
